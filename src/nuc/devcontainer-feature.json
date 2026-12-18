@@ -1,6 +1,6 @@
 {
   "id": "nuc",
-  "version": "0.3.1",
+  "version": "0.4.0",
   "name": "nuc",
   "description": "Installs nuc, the mechanics of the NUC template, from the release of hivevm/nuc-tools this Feature version names, verified against its checksums.",
   "documentationURL": "https://github.com/hivevm/features/tree/main/src/nuc",
